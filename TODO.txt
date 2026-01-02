@@ -1,0 +1,81 @@
+Aggiungere in .\install\3-terminal.sh i pacchetti che mi servono per zsh
+
+File .\install\4-config.sh
+Settare source .zshrv
+
+Nel file install\5-package
+Vedere se installare i paccheti di Omarchy
+hyprshot walker-bin libqalculate waybar mako swaybg swayosd
+
+Vedere quale applicazioni mettere nella cartella
+/home/hyprarch/.local/share/hyprarch/applications/
+Vedere Omarchy quali ha messo
+
+Venere  se creare scritp install per driver Nvidia, vedere script Omarchy
+
+Vedere se sostituire swaync con dunst
+
+Per Neovim ho clonato il mio repository di Neovim vedere se fare una installazione minimale
+
+Usare Gum su tutte le parti che ho messo echo
+
+
+Vedere se installare e configurare plymouth [Omarchy]
+
+Vedere se settare power.sh per profilo prestazioni, io uso cpupower [Omarchy]
+
+Vedere se installare printer.sh, io non lo uso [Omarchy]
+
+
+Vedere se installare ruby.sh perche usa mise io uso asdf, [Omarchy]
+
+Vedere se instalare webaps.sh [Omarchy]
+
+In xtras.sh vedere qyali applicazioni installare [Omarchy]
+
+
+Aggiungere la gestione dei colori che ho aggiunto con /home/ichelema/.local/bin/color_picker.sh
+Ho utilizzato oklch-color-picker
+
+Settare lo script per installazione driver Nvidia
+
+Sistemare lo script per power.sh vedere se lo posso migliorare con i miei settaggi
+
+
+Controllare se posso mnigliore lo script per il firewall
+
+
+Vedere settaggi per Neovim da impostare in /home/ichelema/.local/share/hyprarch/install/config/development/nvim.sh
+
+Vedere i settaggi di /home/ichelema/.local/share/hyprarch/install/config/development/ruby.sh
+
+
+Vedere i settaggi di /home/ichelema/.local/share/hyprarch/install/config/development/docker.sh
+
+
+Vedere settagggi in /home/ichelema/.local/share/hyprarch/install/config/desktop/theme.sh
+
+
+Vedere se installare cups per la stampa [Omarchy]
+
+Vedere se installare WebAPP [Omarchy]
+
+Vedere se installare xtras [Omarchy]
+
+Vedere se usare lo script e abilitare lo script
+/home/ichelema/.local/share/hyprarch/install/config/timezones.sh
+Per ora lo ho lasciato commentato in /home/ichelema/.local/share/hyprarch/install/config/init.sh
+
+
+Configurare walker
+
+
+Vedere se lasciare exec-once = uwsm app -- fcitx5
+in /home/ichelema/.local/share/hyprarch/configs/.local/share/hypr/autostart.conf
+
+
+Vedere se laciare i temi in for f in ~/.local/share/hyprarch/themes/*; do ln -s "$f" ~/.config/hyprarch/themes/; done
+o metterli nella cartella ~/.local/share/hypr/themes e copiarli insieme alla  directory /home/ichelema/.local/share/hyprarch/configs/.local/share/hypr
+
+
+Veder se usare e installare fcitx [Omarchy]
